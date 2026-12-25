@@ -1,0 +1,17 @@
+# Tez analizleri Google Colab'da (Python 3.13, Tesla T4 GPU, CUDA 13.0) çalıştırıldı.
+# Sürümler, son çalıştırmanın ortam kaydından (R6/R6_13_pip_freeze.txt) alınmıştır.
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+torch==2.14.1          # çalıştırmada: 2.14.1+cu130 (GPU için CUDA'lı sürüm kurun)
+matplotlib==3.10.0
+seaborn==0.13.2
+transformers==5.24.1   # Bio_ClinicalBERT (emilyalsentzer/Bio_ClinicalBERT, revizyon d5892b39)
+captum==0.9.0          # Integrated Gradients
+shap==0.54.1           # KernelSHAP
+xgboost==3.4.1         # R2 referans modeli
+lightgbm==4.6.0        # R2 referans modeli
+google-cloud-bigquery==3.47.2  # MIMIC-IV erişimi
+db-dtypes==1.9.0       # BigQuery -> pandas
+huggingface_hub==1.33.0        # R6: model revizyon kaydı (isteğe bağlı)

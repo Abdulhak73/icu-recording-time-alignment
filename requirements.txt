@@ -1,0 +1,19 @@
+# Versions printed in the Colab runtime used for the paper (Python 3.13.18, T4 GPU)
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+torch==2.14.1
+matplotlib==3.10.0
+seaborn==0.13.2
+transformers==5.24.1
+captum==0.9.0
+shap==0.54.1
+xgboost==3.4.1
+lightgbm==4.6.0
+google-cloud-bigquery==3.47.2
+db-dtypes==1.9.0
+huggingface_hub==1.33.0
+# Only for tests/ (no database access needed)
+duckdb
+sqlglot
